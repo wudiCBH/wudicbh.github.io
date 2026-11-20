@@ -29,7 +29,8 @@ The homepage uses still previews to avoid downloading all six videos at once.
 Each project page offers native video controls and an independent video link.
 Publication details are readable without JavaScript.
 
-The teaser uses `images/binghongchen_teaser.jpg` as its background. On desktop,
+The compact teaser shares the page’s content width and uses
+`images/binghongchen_teaser.jpg` as its background. On desktop,
 the photo fades in and slides left while the name, quote, introduction, and
 contact icons appear in sequence. On phones, the photo sits above the content.
 The entrance runs once per page load, respects reduced-motion preferences, and
