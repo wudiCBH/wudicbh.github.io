@@ -28,8 +28,9 @@ The homepage uses still previews to avoid downloading all six videos at once.
 Each project page offers native video controls and an independent video link.
 Publication details are readable without JavaScript.
 
-The source’s placeholder LinkedIn link is omitted until a real profile URL is
-available. The original site credited the
+The introduction restores the original icon row for email, CV, LinkedIn, Google
+Scholar, X / Twitter, Xiaohongshu, and GitHub. The LinkedIn URL is still the
+placeholder from `main` until a real profile URL is available. The original site credited the
 [Jon Barron website template](https://github.com/jonbarron/jonbarron_website).
 
 ## GitHub Pages
