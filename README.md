@@ -20,6 +20,7 @@ Open <http://localhost:8000>. No package installation or build step is needed.
 - `index.html`: introduction, project summaries, education, experience, and CV links.
 - `projects/*.html`: full publication titles, authors, abstracts, links, and videos.
 - `stylesheet.css`: shared styles and responsive layouts.
+- `assets/hero.js`: starts the teaser entrance after the background photo loads.
 - `project/`: the original six demonstration videos.
 - `assets/`: video preview frames and self-hosted Roboto fonts, with their license.
 - `images/` and `data/`: original photos, logos, and CV.
@@ -27,6 +28,13 @@ Open <http://localhost:8000>. No package installation or build step is needed.
 The homepage uses still previews to avoid downloading all six videos at once.
 Each project page offers native video controls and an independent video link.
 Publication details are readable without JavaScript.
+
+The teaser uses `images/binghongchen_teaser.jpg` as its background. On desktop,
+the photo fades in and slides left while the name, quote, introduction, and
+contact icons appear in sequence. On phones, the photo sits above the content.
+The entrance runs once per page load, respects reduced-motion preferences, and
+falls back to the fully visible layout without JavaScript. Direct section links
+and keyboard focus skip the entrance.
 
 The introduction restores the original icon row for email, CV, LinkedIn, Google
 Scholar, X / Twitter, Xiaohongshu, and GitHub. The LinkedIn URL is still the
