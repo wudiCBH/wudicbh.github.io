@@ -1,5 +1,39 @@
-# Binghong Personal Website
+# Binghong Chen’s Personal Website
 
-```Bash
+A static research portfolio, with a homepage and six project pages. This redesign
+adapts the layout, colors, and typography of
+[Yonghan Jiao’s portfolio](https://github.com/bachmanin0vsky/bachmanin0vsky.github.io)
+to Binghong’s existing research, education, and experience.
+
+## Preview locally
+
+From this directory, run:
+
+```bash
 python3 -m http.server 8000
 ```
+
+Open <http://localhost:8000>. No package installation or build step is needed.
+
+## Edit the site
+
+- `index.html`: introduction, project summaries, education, experience, and CV links.
+- `projects/*.html`: full publication titles, authors, abstracts, links, and videos.
+- `stylesheet.css`: shared styles and responsive layouts.
+- `project/`: the original six demonstration videos.
+- `assets/`: video preview frames and self-hosted Roboto fonts, with their license.
+- `images/` and `data/`: original photos, logos, and CV.
+
+The homepage uses still previews to avoid downloading all six videos at once.
+Each project page offers native video controls and an independent video link.
+Publication details are readable without JavaScript.
+
+The source’s placeholder LinkedIn link is omitted until a real profile URL is
+available. The original site credited the
+[Jon Barron website template](https://github.com/jonbarron/jonbarron_website).
+
+## GitHub Pages
+
+The site can be served directly from the repository root. `.nojekyll` disables
+Jekyll processing. The redesign is on `redesign/reference-portfolio`; preview and
+review it before merging it into the branch used for GitHub Pages deployment.
