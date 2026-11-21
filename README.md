@@ -1,6 +1,6 @@
 # Binghong Chen’s Personal Website
 
-A static research portfolio, with a homepage and six project pages. This redesign
+A static research portfolio with all content on one page. This redesign
 adapts the layout, colors, and typography of
 [Yonghan Jiao’s portfolio](https://github.com/bachmanin0vsky/bachmanin0vsky.github.io)
 to Binghong’s existing research, education, and experience.
@@ -18,7 +18,6 @@ Open <http://localhost:8000>. No package installation or build step is needed.
 ## Edit the site
 
 - `index.html`: introduction, research publications, education, experience, personal projects, and CV links.
-- `projects/*.html`: full publication titles, authors, abstracts, links, and videos.
 - `stylesheet.css`: shared styles and responsive layouts.
 - `assets/hero.js`: starts the teaser entrance after the background photo loads.
 - `assets/research.js`: plays muted project previews when they enter the viewport.
@@ -29,7 +28,7 @@ Open <http://localhost:8000>. No package installation or build step is needed.
 The homepage follows the original site's publication list: video previews on the
 left, with full titles, authors, venues, and resource links on the right. Personal
 projects have their own section after experience. Abstracts expand in place using
-native disclosure controls, and each entry also links to its detailed project page.
+native disclosure controls, with direct links to available papers, code, and project websites.
 Previews start only when visible and pause when scrolled away. Reduced-motion and
 data-saving preferences disable automatic playback. Native video controls and
 abstracts remain usable without JavaScript.
