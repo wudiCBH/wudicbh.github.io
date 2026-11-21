@@ -106,7 +106,7 @@ sub, sup { line-height: 0; }
   width: 110%;
   max-width: none;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: 30% 38%;
   filter: saturate(.85);
   transform: translate3d(var(--photo-end), 0, 0) scale(1.02);
