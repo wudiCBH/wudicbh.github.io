@@ -17,17 +17,22 @@ Open <http://localhost:8000>. No package installation or build step is needed.
 
 ## Edit the site
 
-- `index.html`: introduction, project summaries, education, experience, and CV links.
+- `index.html`: introduction, research publications, education, experience, personal projects, and CV links.
 - `projects/*.html`: full publication titles, authors, abstracts, links, and videos.
 - `stylesheet.css`: shared styles and responsive layouts.
 - `assets/hero.js`: starts the teaser entrance after the background photo loads.
+- `assets/research.js`: plays muted project previews when they enter the viewport.
 - `project/`: the original six demonstration videos.
 - `assets/`: video preview frames and self-hosted Roboto fonts, with their license.
 - `images/` and `data/`: original photos, logos, and CV.
 
-The homepage uses still previews to avoid downloading all six videos at once.
-Each project page offers native video controls and an independent video link.
-Publication details are readable without JavaScript.
+The homepage follows the original site's publication list: video previews on the
+left, with full titles, authors, venues, and resource links on the right. Personal
+projects have their own section after experience. Abstracts expand in place using
+native disclosure controls, and each entry also links to its detailed project page.
+Previews start only when visible and pause when scrolled away. Reduced-motion and
+data-saving preferences disable automatic playback. Native video controls and
+abstracts remain usable without JavaScript.
 
 The compact teaser shares the page’s content width and uses
 `images/binghongchen_teaser.jpg` as its background. On desktop,

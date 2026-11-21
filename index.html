@@ -11,6 +11,7 @@
   <link rel="preload" as="image" href="images/binghongchen_teaser.jpg" fetchpriority="high">
   <link rel="stylesheet" href="stylesheet.css">
   <script src="assets/hero.js"></script>
+  <script src="assets/research.js" defer></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
@@ -54,68 +55,103 @@
     <section class="band" id="work" aria-labelledby="work-title">
       <div class="shell section-pad">
         <div class="section-heading">
-          <h2 class="section-title" id="work-title">Selected research</h2>
+          <h2 class="section-title" id="work-title">Research</h2>
           <p>Robot learning is the future.</p>
         </div>
-        <div class="project-grid">
-          <article class="feature">
-            <div class="cover"><img src="assets/egox-poster.webp" alt="EgoX manipulation demonstrations across different robot embodiments." width="1200" height="675" loading="lazy" decoding="async"></div>
-            <div class="feature-copy">
-              <p class="eyebrow">Cross-embodiment learning</p>
-              <h3><a href="projects/egox.html">EgoX: cross-embodiment manipulation</a></h3>
-              <p>Learning from human and robot demonstrations through a unified egocentric format and embodiment dreaming.</p>
-              <div class="venue">Dexterous Manipulation Workshop · RSS 2026</div>
-              <span class="feature-link" aria-hidden="true">Explore research</span>
+        <div class="paper-list">
+          <article class="paper" aria-labelledby="egox-title">
+            <figure class="paper-media">
+              <video controls muted loop playsinline preload="none" poster="assets/egox-poster.webp" width="1200" height="675" aria-label="EgoX manipulation demonstrations across different robot embodiments">
+                <source src="project/egox.mp4" type="video/mp4">
+                <a href="project/egox.mp4">Watch the EgoX demonstration</a>.
+              </video>
+            </figure>
+            <div class="paper-copy">
+              <h3 id="egox-title"><a href="https://openreview.net/forum?id=5N48I4UMrw">Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming</a></h3>
+              <p class="paper-authors"><strong>Binghong Chen*</strong>, <a href="https://yaruniu.com/">Yaru Niu</a>*, <a href="https://www.chad-yao.com/">Changwei Yao</a>*, Zhenlong Fang*, <a href="https://shangtaoli.github.io/">Shangtao Li</a>*, <a href="https://revanthsenthil.github.io/">Revanth Senthilkumaran</a>, <a href="https://www.shuai-zhou.com/">Shuai Zhou</a>, <a href="https://yueminm.github.io/">Yuemin Mao</a>, <a href="https://haozhang-thu.github.io/">Hao Zhang</a>, <a href="https://scholar.google.com/citations?user=LYt_2MgAAAAJ&amp;hl=en">Bingqing Chen</a>, Chen Qiu, <a href="https://www.nae.edu/248787/Dr-Hongtei-E-Tseng">H. Eric Tseng</a>, <a href="https://icontrol.ri.cmu.edu/people/changliu.html">Changliu Liu</a>, <a href="https://jonfranc.com/">Jonathan Francis</a>, <a href="https://www.meche.engineering.cmu.edu/directory/bios/zhao-ding.html">Ding Zhao</a></p>
+              <p class="paper-venue"><em><a href="https://dex-manipulation.github.io/rss2026/">4th Workshop on Dexterous Manipulation, RSS 2026</a></em></p>
+              <div class="paper-resources">
+                <details class="paper-abstract">
+                  <summary>Abstract</summary>
+                  <p class="abstract-body">We introduce EgoX, an egocentric cross-embodiment learning framework for manipulation. EgoX records human and robot demonstrations as observation-action trajectories in a unified egocentric format, pretrains a Modularized Cross-Embodiment Transformer with Embodiment Dreaming (MXT+) on the resulting mixture, and finetunes it on target-embodiment demonstrations. We evaluate EgoX on multiple manipulation tasks across five diverse embodiments spanning humanoid, wheeled mobile, tabletop arm, quadrupedal, and tool-use platforms with different end-effectors.</p>
+                </details>
+                <div class="paper-links">
+                  <a href="https://dex-manipulation.github.io/rss2026/pdfs/27_Egocentric_Cross_Embodiment.pdf">PDF</a>
+                  <a href="projects/egox.html">Details</a>
+                </div>
+              </div>
             </div>
           </article>
-          <article class="feature">
-            <div class="cover"><img src="assets/htd-poster.webp" alt="Humanoid manipulation demonstrations with Touch Dreaming." width="1200" height="675" loading="lazy" decoding="async"></div>
-            <div class="feature-copy">
-              <p class="eyebrow">Humanoid manipulation</p>
-              <h3><a href="projects/humanoid-touch-dreaming.html">Humanoid manipulation with touch dreaming</a></h3>
-              <p>Combining touch prediction, VR teleoperation, and whole-body control for versatile humanoid manipulation.</p>
-              <div class="venue">IROS 2026 · RSS 2026 workshop oral presentation</div>
-              <span class="feature-link" aria-hidden="true">Explore research</span>
+          <article class="paper" aria-labelledby="htd-title">
+            <figure class="paper-media">
+              <video controls muted loop playsinline preload="none" poster="assets/htd-poster.webp" width="1200" height="675" aria-label="Humanoid manipulation demonstrations with Touch Dreaming">
+                <source src="project/htd.mp4" type="video/mp4">
+                <a href="project/htd.mp4">Watch the humanoid manipulation demonstration</a>.
+              </video>
+            </figure>
+            <div class="paper-copy">
+              <h3 id="htd-title"><a href="https://humanoid-touch-dream.github.io/">Learning Versatile Humanoid Manipulation with Touch Dreaming</a></h3>
+              <p class="paper-authors"><a href="https://yaruniu.com/">Yaru Niu</a>, Zhenlong Fang, <strong>Binghong Chen</strong>, <a href="https://www.shuai-zhou.com/">Shuai Zhou</a>, <a href="https://revanthsenthil.github.io/">Revanth Senthilkumaran</a>, <a href="https://haozhang-thu.github.io/">Hao Zhang</a>, <a href="https://scholar.google.com/citations?user=LYt_2MgAAAAJ&amp;hl=en">Bingqing Chen</a>, Chen Qiu, <a href="https://www.nae.edu/248787/Dr-Hongtei-E-Tseng">H. Eric Tseng</a>, <a href="https://jonfranc.com/">Jonathan Francis</a>, <a href="https://www.meche.engineering.cmu.edu/directory/bios/zhao-ding.html">Ding Zhao</a></p>
+              <p class="paper-venue"><em>International Conference on Intelligent Robots and Systems (IROS 2026)</em></p>
+              <p class="paper-venue"><em><a href="https://wcbm-workshop.github.io/rss2026/">Whole-Body Control and Bimanual Manipulation Workshop, RSS 2026</a></em> · <strong>Oral Presentation</strong></p>
+              <div class="paper-resources">
+                <details class="paper-abstract">
+                  <summary>Abstract</summary>
+                  <p class="abstract-body">We introduce Humanoid Transformer with Touch Dreaming (HTD), which includes future hand-joint-force prediction and EMA-supervised tactile-latent prediction for versatile humanoid manipulation. We develop a whole-body humanoid manipulation system that combines VR teleoperation with an RL-based whole-body controller. We evaluate five humanoid manipulation tasks spanning insertion, rigid-object reorientation, deformable-object handling, tool use, and bimanual loco-manipulation.</p>
+                </details>
+                <div class="paper-links">
+                  <a href="https://humanoid-touch-dream.github.io/">Webpage</a>
+                  <a href="https://arxiv.org/pdf/2604.13015v2">arXiv</a>
+                  <a href="projects/humanoid-touch-dreaming.html">Details</a>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="paper" aria-labelledby="dwrk-title">
+            <figure class="paper-media">
+              <video controls muted loop playsinline preload="none" poster="assets/dwrk-poster.webp" width="1200" height="675" aria-label="Dexterous Wristed Robotic Kit performing surgical manipulation tasks">
+                <source src="project/dwrk.mp4" type="video/mp4">
+                <a href="project/dwrk.mp4">Watch the surgical robot demonstration</a>.
+              </video>
+            </figure>
+            <div class="paper-copy">
+              <h3 id="dwrk-title"><a href="projects/dexterous-wristed-robotic-kit.html">Towards Autonomous Robot-Assisted Minimally Invasive Surgery: a Dexterous Wristed Robotic Kit (DWRK) for Surgical Tasks</a></h3>
+              <p class="paper-authors">Qiming Wu, Xinbo Chen, <strong>Binghong Chen</strong>, <a href="https://fanghaow.github.io/">Fanghao Wang</a>, <a href="https://www.linkedin.com/in/sibo-hao-baa690156/?originalSubdomain=de">Sibo Hao</a>, <a href="https://www.ce.cit.tum.de/en/air/people/alumni/httpswwwintumdei06peoplemingchuan-zhou-meng-1/">Mingchuan Zhou</a>, <a href="https://scholar.google.com/citations?user=96WZ_8AAAAAJ&amp;hl=en">Limin Zeng</a></p>
+              <div class="paper-resources">
+                <details class="paper-abstract">
+                  <summary>Abstract</summary>
+                  <p class="abstract-body">We introduce Dexterous Wristed Robotic Kit (DWRK), designed for autonomous robot-assisted minimally invasive surgery. DWRK provides a reliable modular platform with high dexterity for performing surgical manipulation tasks, enabling data-driven learning approaches toward full surgical autonomy. We implement several benchmark imitation learning algorithms based on this platform.</p>
+                </details>
+                <div class="paper-links"><a href="projects/dexterous-wristed-robotic-kit.html">Details</a></div>
+              </div>
+            </div>
+          </article>
+          <article class="paper" aria-labelledby="sttrl-title">
+            <figure class="paper-media">
+              <video controls muted loop playsinline preload="none" poster="assets/micro-poster.webp" width="1200" height="675" aria-label="Microgripper navigation and dynamic target tracking with STTRL-DVO">
+                <source src="project/micro.mp4" type="video/mp4">
+                <a href="project/micro.mp4">Watch the microgripper demonstration</a>.
+              </video>
+            </figure>
+            <div class="paper-copy">
+              <h3 id="sttrl-title"><a href="https://ieeexplore.ieee.org/document/11554436">STTRL-DVO: Transformer-based Reinforcement Learning for Robust Dynamic Target Tracking in Cluttered Environment</a></h3>
+              <p class="paper-authors"><a href="https://fanghaow.github.io/">Fanghao Wang</a>*, <strong>Binghong Chen*</strong>, <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=oRMlWi4AAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Youchao Zhang</a>, Xiangyu Guo, Yining Lyu, Chuanjie Liu, <a href="https://www.ce.cit.tum.de/en/air/people/prof-dr-ing-habil-alois-knoll/">Alois Knoll</a>, Di Cui, Huanyu Jiang, <a href="https://person.zju.edu.cn/en/0089059">Yibin Ying</a>, <a href="https://www.ce.cit.tum.de/en/air/people/alumni/httpswwwintumdei06peoplemingchuan-zhou-meng-1/">Mingchuan Zhou</a></p>
+              <p class="paper-venue"><em>IEEE Transactions on Robotics (TRO), 2026</em></p>
+              <div class="paper-resources">
+                <details class="paper-abstract">
+                  <summary>Abstract</summary>
+                  <p class="abstract-body">We proposed a Transformer-based RL framework to help microgripper navigate within a constrained environment with lots of dynamic obstacles and capture the dynamic target. We adopt virtual lidar information for robust perception and use Transformer to extract spatial and temporal information. We propose a deterministic velocity obstacle (DVO), an improved variant of the velocity obstacle (VO), where the sampling process is replaced with odometry-based computation to provide guidance during RL training.</p>
+                </details>
+                <div class="paper-links">
+                  <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11554436">PDF</a>
+                  <a href="https://github.com/fanghaow/STTRL-DVO">Code</a>
+                  <a href="projects/sttrl-dvo.html">Details</a>
+                </div>
+              </div>
             </div>
           </article>
         </div>
-        <div class="more-work">
-          <h3 class="subheading">More research &amp; personal projects</h3>
-          <ul class="experience-list">
-            <li>
-              <div>
-                <p class="eyebrow">Surgical robotics</p>
-                <h3><a href="projects/dexterous-wristed-robotic-kit.html">Dexterous Wristed Robotic Kit</a></h3>
-              </div>
-              <p class="summary">A modular, dexterous platform for surgical manipulation and benchmarking imitation learning algorithms.</p>
-              <span class="feature-link" aria-hidden="true">View project</span>
-            </li>
-            <li>
-              <div>
-                <p class="eyebrow">Reinforcement learning</p>
-                <h3><a href="projects/sttrl-dvo.html">Dynamic target tracking with STTRL-DVO</a></h3>
-              </div>
-              <p class="summary">Transformer-based reinforcement learning helps a microgripper navigate dynamic obstacles and capture a moving target.</p>
-              <span class="feature-link" aria-hidden="true">View project</span>
-            </li>
-            <li>
-              <div>
-                <p class="eyebrow">Personal project · Flight control</p>
-                <h3><a href="projects/quadrotor-fault-tolerant-control.html">Fault-tolerant quadrotor control</a></h3>
-              </div>
-              <p class="summary">Training a drone to stabilize and track trajectories with a failed rotor using RLtools. Successful in simulation; real-world transfer remains a challenge.</p>
-              <span class="feature-link" aria-hidden="true">View project</span>
-            </li>
-            <li>
-              <div>
-                <p class="eyebrow">Personal project · Robot design</p>
-                <h3><a href="projects/agricultural-robotics.html">Student agricultural robotics</a></h3>
-              </div>
-              <p class="summary">End-effector design and motion control for competition robots. First place at the 2024 ASABE Student Robotics Competition.</p>
-              <span class="feature-link" aria-hidden="true">View project</span>
-            </li>
-          </ul>
-        </div>
+        <p class="contribution-note">* Equal contribution</p>
       </div>
     </section>
 
@@ -164,6 +200,51 @@
             <p class="date">April – July 2025</p>
           </li>
         </ul>
+      </div>
+    </section>
+    <section class="band" id="personal-projects" aria-labelledby="personal-title">
+      <div class="shell section-pad">
+        <h2 class="section-title" id="personal-title">Personal projects</h2>
+        <div class="paper-list">
+          <article class="paper" aria-labelledby="quadrotor-title">
+            <figure class="paper-media">
+              <video controls muted loop playsinline preload="none" poster="assets/ftc-poster.webp" width="1200" height="675" aria-label="Quadrotor fault-tolerant control demonstration">
+                <source src="project/FTC.mp4" type="video/mp4">
+                <a href="project/FTC.mp4">Watch the quadrotor demonstration</a>.
+              </video>
+            </figure>
+            <div class="paper-copy">
+              <h3 id="quadrotor-title"><a href="projects/quadrotor-fault-tolerant-control.html">A Fast Reinforcement Learning Approach for Fault Tolerant Control of Quadrotor</a></h3>
+              <div class="paper-resources">
+                <details class="paper-abstract">
+                  <summary>Abstract</summary>
+                  <p class="abstract-body">Trained a small drone to stabilize and track trajectories with a completely failed rotor via RLtools, a C++ RL library for accelerating the training process. It succeeded in simulation but failed in reality.</p>
+                </details>
+                <div class="paper-links"><a href="projects/quadrotor-fault-tolerant-control.html">Details</a></div>
+              </div>
+            </div>
+          </article>
+          <article class="paper" aria-labelledby="agricultural-title">
+            <figure class="paper-media">
+              <video controls muted loop playsinline preload="none" poster="assets/arc-poster.webp" width="1200" height="675" aria-label="Student agricultural robotics competition demonstration">
+                <source src="project/arc.mp4" type="video/mp4">
+                <a href="project/arc.mp4">Watch the agricultural robot demonstration</a>.
+              </video>
+            </figure>
+            <div class="paper-copy">
+              <h3 id="agricultural-title"><a href="projects/agricultural-robotics.html">Student Agricultural Robotics Competitions</a></h3>
+              <p class="paper-venue"><em>First Place Award in 2024 ASABE Student Robotics Competition, Anaheim, USA</em></p>
+              <p class="paper-venue"><em>Second Prize in China Agricultural Robot Competition, Wuhan, China</em></p>
+              <div class="paper-resources">
+                <details class="paper-abstract">
+                  <summary>Abstract</summary>
+                  <p class="abstract-body">I am mainly responsible for mechanical design of the end-effectors and building controllers for navigation and specific motion.</p>
+                </details>
+                <div class="paper-links"><a href="projects/agricultural-robotics.html">Details</a></div>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
   </main>
