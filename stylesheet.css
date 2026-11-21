@@ -362,7 +362,7 @@ sub, sup { line-height: 0; }
 .social-links img { width: 28px; height: 28px; object-fit: cover; border-radius: 4px; }
 .section-heading { margin-bottom: 1.52rem; }
 .section-heading .section-title { margin-bottom: 0; }
-.section-heading p { margin-top: .8rem; color: var(--muted); }
+.section-heading p { margin-top: .8rem; color: var(--muted); text-align: right; }
 .education-heading { font: 700 1rem / 1.5 var(--body); letter-spacing: 0; margin-bottom: 1rem; }
 .background .date { font-size: .875rem; }
 .work-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
