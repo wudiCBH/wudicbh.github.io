@@ -30,7 +30,11 @@ Open <http://localhost:8000>. No package installation or build step is needed.
 The homepage follows the original site's publication list: video previews on the
 left, with full titles, authors, venues, and resource links on the right. Personal
 projects have their own section after research. Abstracts expand in place using
-native disclosure controls, with direct links to available papers, code, and project websites.
+native disclosure controls. Available resources follow this order: Abstract,
+Webpage, arXiv/Paper, Code, Video (YouTube), X summary, and Rednote summary.
+EgoX and Touch Dreaming use
+the resource links listed on [Yaru Niu’s website](https://yaruniu.com/), plus
+Binghong’s Rednote summaries.
 Previews start only when visible and pause when scrolled away. Reduced-motion and
 data-saving preferences disable automatic playback. Native video controls and
 abstracts remain usable without JavaScript.
@@ -53,8 +57,8 @@ falls back to the fully visible layout without JavaScript. Direct section links
 and keyboard focus skip the entrance.
 
 The introduction restores the original icon row for email, CV, LinkedIn, Google
-Scholar, X / Twitter, Xiaohongshu, and GitHub. The LinkedIn URL is still the
-placeholder from `main` until a real profile URL is available. The original site credited the
+Scholar, X / Twitter, Xiaohongshu, and GitHub. The LinkedIn icon links directly to
+[Binghong’s profile](https://www.linkedin.com/in/binghong-chen-003683320/). The original site credited the
 [Jon Barron website template](https://github.com/jonbarron/jonbarron_website).
 
 “More about me” is a plain gray control at the lower-right of the introduction,
