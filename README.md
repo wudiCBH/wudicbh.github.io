@@ -3,7 +3,7 @@
 A static research portfolio with all content on one page. This redesign
 adapts the layout, colors, and typography of
 [Yonghan Jiao’s portfolio](https://github.com/bachmanin0vsky/bachmanin0vsky.github.io)
-to Binghong’s existing research, education, and experience.
+to Binghong’s research and personal projects.
 
 ## Preview locally
 
@@ -17,9 +17,11 @@ Open <http://localhost:8000>. No package installation or build step is needed.
 
 ## Edit the site
 
-- `index.html`: introduction, research publications, education, experience, personal projects, and CV links.
+- `index.html`: introduction, education and work experience, news, research publications, personal projects, and CV links.
 - `stylesheet.css`: shared styles and responsive layouts.
 - `assets/hero.js`: starts the teaser entrance after the background photo loads.
+- `assets/about.js`: reveals Experiences through the “More about me” button.
+- `assets/news.js`: shows four news entries initially and toggles older entries and event photos.
 - `assets/research.js`: plays muted project previews when they enter the viewport.
 - `project/`: the original six demonstration videos.
 - `assets/`: video preview frames and self-hosted Roboto fonts, with their license.
@@ -27,11 +29,20 @@ Open <http://localhost:8000>. No package installation or build step is needed.
 
 The homepage follows the original site's publication list: video previews on the
 left, with full titles, authors, venues, and resource links on the right. Personal
-projects have their own section after experience. Abstracts expand in place using
+projects have their own section after research. Abstracts expand in place using
 native disclosure controls, with direct links to available papers, code, and project websites.
 Previews start only when visible and pause when scrolled away. Reduced-motion and
 data-saving preferences disable automatic playback. Native video controls and
 abstracts remain usable without JavaScript.
+
+News uses short, separate milestones in newest-first order. “Show more” reveals
+all entries after the first four; “Show less” collapses them again. Add new items
+at the start of `#news-list`; the four-entry limit adjusts automatically. The
+news dates use `[MM/YYYY]` format; research dates remain provisional. Update each
+visible date and its matching `datetime="YYYY-MM"` together when editing dates.
+“[show details]” expands the two event photos for the EgoX award or Jensen Huang
+demo. Photos sit side by side on desktop and stack on mobile; click a photo to
+view its original. Without JavaScript, all news entries and photos remain visible.
 
 The compact teaser shares the page’s content width and uses
 `images/binghongchen_teaser.jpg` as its background. On desktop,
@@ -46,8 +57,18 @@ Scholar, X / Twitter, Xiaohongshu, and GitHub. The LinkedIn URL is still the
 placeholder from `main` until a real profile URL is available. The original site credited the
 [Jon Barron website template](https://github.com/jonbarron/jonbarron_website).
 
+“More about me” is a plain gray control at the lower-right of the introduction,
+below the contact icons. It opens a full-width section between the introduction
+and News. Experiences has separate Education and
+Employment rows, using the existing CMU, HKU, Zhejiang, and Bosch logos alongside
+concise degrees or roles, dates, and mentors. HKU is listed as a visiting-student
+experience; Bosch is the work entry.
+The section starts collapsed, supports keyboard controls and direct links, and
+stays visible if JavaScript is unavailable. “Back to introduction” closes it and
+returns focus to the opening button.
+
 ## GitHub Pages
 
-The site can be served directly from the repository root. `.nojekyll` disables
-Jekyll processing. The redesign is on `redesign/reference-portfolio`; preview and
-review it before merging it into the branch used for GitHub Pages deployment.
+The site can be served directly from the repository root on `main`. `.nojekyll`
+disables Jekyll processing. Preview changes locally before merging them into
+`main` for GitHub Pages deployment.
