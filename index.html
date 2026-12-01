@@ -9,11 +9,10 @@
   <link rel="canonical" href="https://wudicbh.github.io/">
   <link rel="icon" href="images/binghong.jpg" type="image/jpeg">
   <link rel="preload" as="image" href="images/binghongchen_teaser.jpg" fetchpriority="high">
-  <link rel="stylesheet" href="stylesheet.css?v=20261122-11">
+  <link rel="stylesheet" href="stylesheet.css?v=20261128-1">
   <script src="assets/hero.js"></script>
   <script src="assets/about.js" defer></script>
   <script src="assets/news.js?v=20261122-9" defer></script>
-  <script src="assets/research.js" defer></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
@@ -40,7 +39,7 @@
         <div class="hero-copy">
           <h1 id="home-title"><span>Binghong</span> <span>Chen</span></h1>
           <p class="hero-role">Let us build the physical AGI.</p>
-          <p class="hero-bio">I’m a master’s student in Mechanical Engineering at <a href="https://www.cmu.edu/">Carnegie Mellon University</a>, working in the <a href="https://safeai-lab.github.io/">SafeAI Lab</a> with <a href="https://www.meche.engineering.cmu.edu/directory/bios/zhao-ding.html">Prof. Ding Zhao</a>. I also interned in robot learning at <a href="https://www.bosch.com/">Bosch, Pittsburgh</a>, advised by <a href="https://jonfranc.com/">Jonathan Francis</a>.</p>
+          <p class="hero-bio">I’m a master’s student in Mechanical Engineering at <a href="https://www.cmu.edu/">Carnegie Mellon University</a>, working in the <a href="https://safeai-lab.github.io/">SafeAI Lab</a> with <a href="https://www.meche.engineering.cmu.edu/directory/bios/zhao-ding.html">Prof. Ding Zhao</a>. I am also a robot learning intern at <a href="https://www.bosch.com/">Bosch, Pittsburgh</a>, advised by <a href="https://jonfranc.com/">Jonathan Francis</a>.</p>
           <nav class="social-links" aria-label="Contact and profiles">
             <a href="mailto:binghong@andrew.cmu.edu" aria-label="Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
             <a href="data/Binghong_Chen_CV.pdf" aria-label="CV" title="CV"><i class="ai ai-cv" aria-hidden="true"></i></a>
@@ -189,15 +188,15 @@
       <div class="shell section-pad">
         <div class="section-heading">
           <h2 class="section-title" id="work-title">Research</h2>
-          <p>Robot learning is the future.</p>
+          <p class="contribution-note">* Equal contribution</p>
         </div>
         <div class="paper-list">
           <article class="paper" aria-labelledby="egox-title">
             <figure class="paper-media">
-              <video controls muted loop playsinline preload="none" poster="assets/egox-poster.webp" width="1200" height="675" aria-label="EgoX manipulation demonstrations across different robot embodiments">
-                <source src="project/egox.mp4" type="video/mp4">
-                <a href="project/egox.mp4">Watch the EgoX demonstration</a>.
-              </video>
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="assets/egox-poster.webp">
+                <img src="project/egox.gif" alt="EgoX manipulation demonstrations across different robot embodiments" width="400" height="225" loading="lazy" decoding="async">
+              </picture>
             </figure>
             <div class="paper-copy">
               <h3 id="egox-title"><a href="https://egox-dream.github.io/">EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming</a></h3>
@@ -223,10 +222,10 @@
           </article>
           <article class="paper" aria-labelledby="htd-title">
             <figure class="paper-media">
-              <video controls muted loop playsinline preload="none" poster="assets/htd-poster.webp" width="1200" height="675" aria-label="Humanoid manipulation demonstrations with Touch Dreaming">
-                <source src="project/htd.mp4" type="video/mp4">
-                <a href="project/htd.mp4">Watch the humanoid manipulation demonstration</a>.
-              </video>
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="assets/htd-poster.webp">
+                <img src="project/htd.gif" alt="Humanoid manipulation demonstrations with Touch Dreaming" width="400" height="225" loading="lazy" decoding="async">
+              </picture>
             </figure>
             <div class="paper-copy">
               <h3 id="htd-title"><a href="https://humanoid-touch-dream.github.io/">Learning Versatile Humanoid Manipulation with Touch Dreaming</a></h3>
@@ -251,10 +250,10 @@
           </article>
           <article class="paper" aria-labelledby="sttrl-title">
             <figure class="paper-media">
-              <video controls muted loop playsinline preload="none" poster="assets/micro-poster.webp" width="1200" height="675" aria-label="Microgripper navigation and dynamic target tracking with STTRL-DVO">
-                <source src="project/micro.mp4" type="video/mp4">
-                <a href="project/micro.mp4">Watch the microgripper demonstration</a>.
-              </video>
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="assets/micro-poster.webp">
+                <img src="project/micro.gif" alt="Microgripper navigation and dynamic target tracking with STTRL-DVO" width="400" height="225" loading="lazy" decoding="async">
+              </picture>
             </figure>
             <div class="paper-copy">
               <h3 id="sttrl-title"><a href="https://ieeexplore.ieee.org/document/11554436">STTRL-DVO: Transformer-based Reinforcement Learning for Robust Dynamic Target Tracking in Cluttered Environment</a></h3>
@@ -274,10 +273,10 @@
           </article>
           <article class="paper" aria-labelledby="dwrk-title">
             <figure class="paper-media">
-              <video controls muted loop playsinline preload="none" poster="assets/dwrk-poster.webp" width="1200" height="675" aria-label="Dexterous Wristed Robotic Kit performing surgical manipulation tasks">
-                <source src="project/dwrk.mp4" type="video/mp4">
-                <a href="project/dwrk.mp4">Watch the surgical robot demonstration</a>.
-              </video>
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="assets/dwrk-poster.webp">
+                <img src="project/dwrk.gif" alt="Dexterous Wristed Robotic Kit performing surgical manipulation tasks" width="400" height="225" loading="lazy" decoding="async">
+              </picture>
             </figure>
             <div class="paper-copy">
               <h3 id="dwrk-title">Towards Autonomous Robot-Assisted Minimally Invasive Surgery: A Dexterous Wristed Robotic Kit (DWRK) for Surgical Tasks</h3>
@@ -292,7 +291,6 @@
             </div>
           </article>
         </div>
-        <p class="contribution-note">* Equal contribution</p>
       </div>
     </section>
 
@@ -302,10 +300,10 @@
         <div class="paper-list">
           <article class="paper" aria-labelledby="quadrotor-title">
             <figure class="paper-media">
-              <video controls muted loop playsinline preload="none" poster="assets/ftc-poster.webp" width="1200" height="675" aria-label="Quadrotor fault-tolerant control demonstration">
-                <source src="project/FTC.mp4" type="video/mp4">
-                <a href="project/FTC.mp4">Watch the quadrotor demonstration</a>.
-              </video>
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="assets/ftc-poster.webp">
+                <img src="project/FTC.gif" alt="Quadrotor fault-tolerant control demonstration" width="400" height="225" loading="lazy" decoding="async">
+              </picture>
             </figure>
             <div class="paper-copy">
               <h3 id="quadrotor-title">A Fast Reinforcement Learning Approach for Fault Tolerant Control of Quadrotor</h3>
@@ -319,10 +317,10 @@
           </article>
           <article class="paper" aria-labelledby="agricultural-title">
             <figure class="paper-media">
-              <video controls muted loop playsinline preload="none" poster="assets/arc-poster.webp" width="1200" height="675" aria-label="Student agricultural robotics competition demonstration">
-                <source src="project/arc.mp4" type="video/mp4">
-                <a href="project/arc.mp4">Watch the agricultural robot demonstration</a>.
-              </video>
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="assets/arc-poster.webp">
+                <img src="project/arc.gif" alt="Student agricultural robotics competition demonstration" width="400" height="225" loading="lazy" decoding="async">
+              </picture>
             </figure>
             <div class="paper-copy">
               <h3 id="agricultural-title">Student Agricultural Robotics Competitions</h3>

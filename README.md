@@ -22,12 +22,11 @@ Open <http://localhost:8000>. No package installation or build step is needed.
 - `assets/hero.js`: starts the teaser entrance after the background photo loads.
 - `assets/about.js`: reveals Experiences through the “More about me” button.
 - `assets/news.js`: shows four news entries initially and toggles older entries and event photos.
-- `assets/research.js`: plays muted project previews when they enter the viewport.
-- `project/`: the original six demonstration videos.
-- `assets/`: video preview frames and self-hosted Roboto fonts, with their license.
+- `project/`: six looping GIF previews and their original demonstration videos.
+- `assets/`: static preview frames and self-hosted Roboto fonts, with their license.
 - `images/` and `data/`: original photos, logos, and CV.
 
-The homepage follows the original site's publication list: video previews on the
+The homepage follows the original site's publication list: GIF previews on the
 left, with full titles, authors, venues, and resource links on the right. Personal
 projects have their own section after research. Abstracts expand in place using
 native disclosure controls. Available resources follow this order: Abstract,
@@ -35,9 +34,11 @@ Webpage, arXiv/Paper, Code, Video (YouTube), X summary, and Rednote summary.
 EgoX and Touch Dreaming use
 the resource links listed on [Yaru Niu’s website](https://yaruniu.com/), plus
 Binghong’s Rednote summaries.
-Previews start only when visible and pause when scrolled away. Reduced-motion and
-data-saving preferences disable automatic playback. Native video controls and
-abstracts remain usable without JavaScript.
+GIF previews load lazily and loop without video controls. Each uses a 400 × 225
+frame at 8 fps and retains the original video's full sequence. Visitors with a
+reduced-motion preference see static preview images through native picture
+sources. Previews and abstracts work without JavaScript. The equal-contribution
+note appears beside the Research heading.
 
 News uses short, separate milestones in newest-first order. “Show more” reveals
 all entries after the first four; “Show less” collapses them again. Add new items
