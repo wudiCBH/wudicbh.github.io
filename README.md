@@ -35,7 +35,7 @@ EgoX and Touch Dreaming use
 the resource links listed on [Yaru Niu’s website](https://yaruniu.com/), plus
 Binghong’s Rednote summaries.
 GIF previews load lazily and loop without video controls. Each uses a 400 × 225
-frame at 8 fps and retains the original video's full sequence. Visitors with a
+frame at 20 fps and retains the original video's full sequence. Visitors with a
 reduced-motion preference see static preview images through native picture
 sources. Previews and abstracts work without JavaScript. The equal-contribution
 note appears beside the Research heading.
